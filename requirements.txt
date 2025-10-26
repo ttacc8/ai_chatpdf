@@ -1,0 +1,9 @@
+langchain
+langchain-openai
+langchain-community
+langchain-text-splitters
+chromadb
+langchain-chroma>=0.1.2
+pypdf
+tiktoken
+langchain-classic
